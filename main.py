@@ -67,8 +67,21 @@ def main():
             print("Au revoir, à bientôt !")
         else:
             print("Option invalide, veuillez choisir 1, 2, 3 ou 0.")*
-def modifier()
-
+def modifier():
+    if not taches:
+        print("Aucune tâche à modifier.")
+        return
+    afficher()
+    saisie = input("Numéro de la tâche à modifier : ").strip()
+    if not saisie.isdigit() or not (1 <= int(saisie) <= len(taches)):
+        print("Numéro inexistant.")
+        return
+    nouveau = input("Nouveau titre : ").strip()
+    if nouveau == "":
+        print("Le titre ne peut pas être vide.")
+        return
+    taches[int(saisie) - 1] = nouveau
+    print("Tâche modifiée.")
 
 main()
 
