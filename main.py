@@ -66,7 +66,8 @@ def main():
         elif choix == "0":
             print("Au revoir, à bientôt !")
         else:
-            print("Option invalide, veuillez choisir 1, 2, 3 ou 0.")
+            print("Option invalide, veuillez choisir 1, 2, 3 ou 0.")*
+def modifier()
 
 
 main()
